@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RailWay - Train Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚂 RailWay</h1>
+            <p>Find and book your perfect train journey</p>
+        </div>
+
+        <div class="search-card">
+            <form class="search-form" id="searchForm">
+                <div class="input-group">
+                    <label for="sourceCode">From</label>
+                    <input 
+                        type="text" 
+                        id="sourceCode" 
+                        name="sourceCode" 
+                        placeholder="Enter station code (e.g., NDLS)"
+                        required
+                        autocomplete="off"
+                    >
+                </div>
+                <div class="input-group">
+                    <label for="destinationCode">To</label>
+                    <input 
+                        type="text" 
+                        id="destinationCode" 
+                        name="destinationCode" 
+                        placeholder="Enter station code (e.g., BCT)"
+                        required
+                        autocomplete="off"
+                    >
+                </div>
+                <button type="submit" class="search-btn" id="searchBtn">
+                    Search Trains
+                </button>
+            </form>
+        </div>
+
+        <div id="loadingDiv" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Searching for trains...</p>
+        </div>
+
+        <div id="errorDiv" style="display: none;"></div>
+
+        <div id="resultsDiv" class="results-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
